@@ -14,3 +14,6 @@ For every role record specification, actual runtime identity, trigger, tool perm
 
 ## Current verified scope
 Four active scheduled workflows updated 18 December: AUREUS, Scout, ASCEND, BYO partner watch. Twenty-one inactive schedules left unchanged. Authenticated Codex runner not exposed in this session. Individual AIDE runtimes not verified. This is a committed standard, not evidence of deployment or a functioning autonomous workforce.
+
+## Founder mandate — shared operational DNA
+One founder instruction must become one durable work order, owned through delivery. Every AIDE uses shared execution, storage, recovery and verification infrastructure; do not duplicate roles or claim autonomous workers without runtime evidence. The assistant and AUREUS must consult this standard before acting on TA GuruLabs work. Resolve routine technical problems internally within authorized capabilities; ask the founder only for essential creative decisions, permissions or expenditure. Prioritize existing unfinished deliverables over expansion. On resumption reconcile outstanding orders and evidence, never require the founder to repeat recorded instructions. Measure verified usable outputs, not activity. Every new or reactivated workflow must adopt this standard before execution. Treat missing integration as an engineering dependency, not a completed task.
